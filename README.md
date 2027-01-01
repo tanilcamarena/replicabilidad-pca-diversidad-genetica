@@ -138,6 +138,7 @@ Charlon, T. et al. (2017). *Replication of the principal component analyses of t
 Repositorio del estudio original:  
 https://github.com/ThomasChln/reproducible-hgdp
 
-## 12. Documento final
+## 12. Documentos finales
 
-[Consultar el PDF final del proyecto](Proyecto_DI104_Replicabilidad_PCA.pdf)
+- [Consultar el PDF final del proyecto](Proyecto_DI104_Replicabilidad_PCA.pdf)
+- [Consultar la publicación en Academia.edu](https://www.academia.edu/185293495/Reproducibilidad_computacional_del_an%C3%A1lisis_de_componentes_principales_aplicado_a_la_diversidad_gen%C3%A9tica_humana_Art%C3%ADculo_cient%C3%ADfico_de_referencia)
