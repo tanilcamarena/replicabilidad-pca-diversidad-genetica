@@ -61,7 +61,7 @@ El análisis produjo los siguientes resultados:
 |---|---:|---:|---:|
 | Global | 957 | 5.58 | 5.31 |
 | Europa | 149 | 2.96 | 2.79 |
-| Middle East | 158 | 3.00 | 2.46 |
+| Middle East | 158 | 3.01 | 2.47 |
 
 Los resultados muestran que los dos primeros componentes principales explican diferentes proporciones de la variabilidad genética dependiendo del conjunto de muestras analizado.
 
