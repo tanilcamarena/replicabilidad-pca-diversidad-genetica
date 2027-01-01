@@ -20,11 +20,12 @@ En este proyecto se desarrolla un análisis exploratorio en Python para aplicar 
 
 ## 3. Estructura del repositorio
 
-El repositorio contiene los siguientes archivos:
+El repositorio contiene los siguientes archivos y carpetas:
 
 - `Charlon_2017_PCA_HGDP.pdf`: artículo científico de referencia.
 - `data/`: conjunto de datos utilizado para el análisis.
-- `PROYECTO_DI104_Replicabilidad_PCA.ipynb`: notebook con el procedimiento y el código desarrollado en Python.
+- `Proyecto_DI104_Replicabilidad_PCA.ipynb`: notebook con el procedimiento y el código desarrollado en Python.
+- `Proyecto_DI104_Replicabilidad_PCA.pdf`: documento final del proyecto.
 - `resultados_PCA.png`: visualización de los resultados del análisis.
 - `resultados_PCA.csv`: tabla con los resultados numéricos.
 - `resultados_PCA.zip`: archivo comprimido de resultados.
@@ -76,10 +77,10 @@ El artículo de Charlon et al. (2017) reporta los siguientes porcentajes de vari
 | Europa | 2.1 | 1.6 |
 | Middle East & North Africa | 3.1 | 2.2 |
 
-En el análisis realizado se obtuvieron porcentajes diferentes:
+En el análisis realizado se obtuvieron los siguientes porcentajes:
 
 - Europa: PC1 = 2.96% y PC2 = 2.79%.
-- Middle East: PC1 = 3.00% y PC2 = 2.46%.
+- Middle East: PC1 = 3.01% y PC2 = 2.47%.
 
 Las diferencias pueden relacionarse con el conjunto de datos utilizado, el número de SNP disponibles, el procesamiento de los genotipos y los procedimientos de imputación y estandarización.
 
@@ -102,7 +103,7 @@ Estas limitaciones deben considerarse al interpretar las diferencias entre ambos
 El análisis puede reproducirse utilizando Google Colab:
 
 1. Descargar o clonar este repositorio.
-2. Abrir el archivo `PROYECTO_DI104_Replicabilidad_PCA.ipynb` en Google Colab.
+2. Abrir el archivo `Proyecto_DI104_Replicabilidad_PCA.ipynb` en Google Colab.
 3. Cargar el archivo de datos disponible en la carpeta `data/`.
 4. Ejecutar las celdas del notebook en orden.
 5. Consultar las tablas y gráficas generadas.
@@ -132,7 +133,11 @@ Aunque los resultados obtenidos presentan diferencias respecto al artículo orig
 
 ## 11. Referencias
 
-Charlon, T. et al. (2017). *Replication of the principal component analyses of the human genome diversity panel*.
+Charlon, T. et al. (2017). *Replication of the principal component analyses of the human genome diversity panel.*
 
 Repositorio del estudio original:  
 https://github.com/ThomasChln/reproducible-hgdp
+
+## 12. Documento final
+
+[Consultar el PDF final del proyecto](Proyecto_DI104_Replicabilidad_PCA.pdf)
